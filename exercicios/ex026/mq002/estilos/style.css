@@ -2,3 +2,21 @@
 
 /* Todos aparelhos */
 
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html, body {
+    width: 100vw;
+    height: 100vh;
+    background-color: green;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: white;
+    text-shadow: 3px 3px 0px rgb(0, 54, 0);
+    padding: 10px;
+}
