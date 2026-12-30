@@ -17,12 +17,12 @@ header {
 header > h1 {
     text-align: center;
     padding: 10px;
+    color: white;
 }
 
 span#burguer {
     background-color: rgb(0, 31, 0);
     color: white;
-    width: 100vw;
     display: block;
     text-align: center;
     padding: 10px;
